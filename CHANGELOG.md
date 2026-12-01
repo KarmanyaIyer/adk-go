@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.10.0](https://github.com/google/adk-go/compare/v2.9.0...v2.10.0) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** bump Go to 1.26.11 and agentanalytics x/net to v0.62.0 ([#2717](https://github.com/google/adk-go/issues/2717)) ([b15b94b](https://github.com/google/adk-go/commit/b15b94b7a6cbab5fdb47e215fdf6f889efbac0c7)), closes [#2716](https://github.com/google/adk-go/issues/2716)
+* **session:** tolerate concurrent schema creation during migration ([#2565](https://github.com/google/adk-go/issues/2565)) ([f84db98](https://github.com/google/adk-go/commit/f84db98a31d05f9828c71cdf44a530e53f586e0b))
+* **workflow:** serialize activations of the same node ([#2491](https://github.com/google/adk-go/issues/2491)) ([e787c3f](https://github.com/google/adk-go/commit/e787c3f2fbead8c0b47c18838d90b7cc5354add9))
+
 ## [2.9.0](https://github.com/google/adk-go/compare/v2.8.0...v2.9.0) (2026-11-30)
 
 
